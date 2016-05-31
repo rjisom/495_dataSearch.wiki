@@ -4,3 +4,4 @@ This first program was part of a course assignment that introduced students to s
 
 The second part of the program had us looking into advancing our search engine to use machine learning techniques to help present better matches. We looked into utilizing tagging algorithms along with clustering, support vectors, and regression. 
 
+Example using map reduce scripts: ![](http://s33.postimg.org/f4s6dmthb/hadoop_Example.png)
